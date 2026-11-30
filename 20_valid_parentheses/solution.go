@@ -27,6 +27,48 @@ func isValid(s string) bool {
 	return len(stack) == 0
 }
 
+// The second solution using map as a data structure
+// for storing the initial valid parentheses:
+
+//func isValid(s string) bool {
+//	if len(s)%2 != 0 {
+//		return false
+//	}
+//
+//	var stack []byte
+//
+//	groups := map[byte]byte{
+//		')': '(',
+//		']': '[',
+//		'}': '{',
+//	}
+//
+//	for i := 0; i < len(s); i++ {
+//		char := s[i]
+//
+//		if char == '(' || char == '[' || char == '{' {
+//			stack = append(stack, char)
+//			continue
+//		}
+//
+//		if len(stack) > 0 {
+//			top := stack[len(stack)-1]
+//
+//			if top == groups[char] {
+//				stack = stack[:len(stack)-1]
+//			} else {
+//				return false
+//			}
+//		} else {
+//			return false
+//		}
+//	}
+//
+//	return len(stack) == 0
+//}
+
+// The third solution using if else statements
+
 //func main() {
 //	fmt.Println(isValid("()"))
 //}
