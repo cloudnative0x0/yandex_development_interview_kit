@@ -1,7 +1,6 @@
 package _228_summary_ranges
 
 import (
-	"fmt"
 	"strconv"
 )
 
@@ -25,7 +24,7 @@ func summaryRanges(nums []int) []string {
 	return result
 }
 
-func main() {
-	nums := []int{0, 1, 2, 4, 5, 7}
-	fmt.Println(summaryRanges(nums))
-}
+//func main() {
+//	nums := []int{0, 1, 2, 4, 5, 7}
+//	fmt.Println(summaryRanges(nums))
+//}
